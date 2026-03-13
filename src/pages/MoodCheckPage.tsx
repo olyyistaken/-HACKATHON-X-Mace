@@ -43,7 +43,7 @@ export default function MoodCheckPage() {
             </TooltipTrigger>
             <TooltipContent side="right" className="max-w-[200px] text-center">
               <p className="font-semibold mb-1">Comment ça marche ?</p>
-              <p className="text-xs">1. Choisissez votre humeur du jour</p>
+              <p className="text-xs">1. Choisissez votre Envie du jour</p>
               <p className="text-xs">2. Indiquez votre niveau d'énergie</p>
               <p className="text-xs mt-1 text-muted-foreground">Nous nous chargeons de vous proposer des activités</p>
             </TooltipContent>
@@ -69,7 +69,7 @@ export default function MoodCheckPage() {
             )}
             {(!mood || !energy) && (
               <span className="text-xs text-muted-foreground">
-                {!mood ? "Choisissez une humeur" : "Choisissez votre niveau d'énergie"}
+                {!mood ? "Choisissez une Envie" : "Choisissez votre niveau d'énergie"}
               </span>
             )}
           </motion.div>
@@ -79,7 +79,7 @@ export default function MoodCheckPage() {
       {/* Mood selection */}
       <div className="mt-8">
         <h2 className="font-display text-lg font-semibold text-foreground mb-4">
-          Votre humeur du jour
+          Votre Envie du jour
         </h2>
         <div className="grid grid-cols-2 gap-3">
           {moods.map((m, i) => {

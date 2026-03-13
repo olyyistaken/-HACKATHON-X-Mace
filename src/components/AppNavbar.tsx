@@ -27,9 +27,9 @@ export function AppNavbar() {
     <nav className="sticky top-0 z-50 border-b border-border bg-background/80 backdrop-blur-md">
       <div className="mx-auto flex h-16 max-w-6xl items-center justify-between px-4">
         <Link to="/mood" className="flex items-center gap-2">
-          <img src={logo} alt="Boucan Canot Eco" className="h-8 w-8" />
+          <img src={logo} alt="ABÉONA Eco" className="h-8 w-8" />
           <span className="font-display text-lg font-semibold text-primary hidden sm:block">
-            Boucan Canot
+            ABÉONA
           </span>
         </Link>
 

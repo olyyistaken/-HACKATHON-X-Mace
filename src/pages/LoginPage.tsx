@@ -50,15 +50,15 @@ export default function LoginPage() {
           className="text-center mb-10"
         >
           <p className="text-xs tracking-[0.25em] text-[hsl(45,30%,65%)] mb-3 font-medium">
-            HÔTEL & RESORT
+            -
           </p>
           <h1 className="font-display text-5xl md:text-6xl font-bold text-[hsl(40,30%,92%)] tracking-wide">
-            BOUCAN CANOT
+            ABÉONA
           </h1>
           <div className="flex items-center gap-3 mt-4 justify-center">
             <div className="h-px w-10 bg-[hsl(45,40%,50%)]" />
             <p className="text-xs tracking-[0.2em] text-[hsl(45,40%,55%)] font-medium">
-              SAINT-GILLES · ÎLE DE LA RÉUNION
+              ÎLE DE LA RÉUNION
             </p>
             <div className="h-px w-10 bg-[hsl(45,40%,50%)]" />
           </div>
@@ -122,7 +122,7 @@ export default function LoginPage() {
                 type="submit"
                 className="w-full rounded-xl bg-gradient-to-r from-[hsl(40,55%,48%)] to-[hsl(35,50%,42%)] py-3.5 text-sm font-bold tracking-[0.1em] text-[hsl(40,30%,95%)] uppercase hover:from-[hsl(40,55%,52%)] hover:to-[hsl(35,50%,46%)] transition-all shadow-[0_4px_20px_-4px_hsl(40,55%,35%/0.4)]"
               >
-                Commencer mon séjour
+                Trouver une activité
               </button>
             </form>
 
@@ -157,7 +157,7 @@ export default function LoginPage() {
       {/* Footer */}
       <div className="relative z-10 pb-6 pt-8">
         <p className="text-xs text-[hsl(192,15%,40%)]">
-          © 2026 Boucan Canot · Tous droits réservés
+          © 2026 ABÉONA · Tous droits réservés
         </p>
       </div>
     </div>

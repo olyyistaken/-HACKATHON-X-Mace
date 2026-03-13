@@ -62,11 +62,11 @@ export default function DashboardPage() {
           </div>
           <p className="text-muted-foreground">Votre journée est encore vide.</p>
           <p className="text-sm text-muted-foreground">
-            Définissez votre humeur ou explorez les activités pour commencer à planifier.
+            Définissez votre Envie ou explorez les activités pour commencer à planifier.
           </p>
           <div className="flex gap-2 justify-center">
             <Button onClick={() => navigate("/mood")} className="gradient-tropical text-primary-foreground">
-              Définir mon mood
+              Définir mon envie
             </Button>
             <Button variant="outline" onClick={() => navigate("/activites")}>
               Voir les activités
@@ -76,11 +76,11 @@ export default function DashboardPage() {
       ) : (
         <div className="mt-6 space-y-6">
 
-          {/* Humeur du jour */}
+          {/* Envie du jour */}
           {mood && (
             <motion.section initial={{ opacity: 0, y: 10 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: 0.1 }}>
               <h2 className="text-sm font-semibold text-muted-foreground uppercase tracking-wide mb-3">
-                Humeur du jour
+                Envie du jour
               </h2>
               <div className={`rounded-xl border p-4 flex items-center justify-between ${meta?.color}`}>
                 <div className="flex items-center gap-3">
@@ -228,9 +228,9 @@ export default function DashboardPage() {
               animate={{ opacity: 1 }}
               className="rounded-xl border border-dashed border-border p-4 text-center space-y-2"
             >
-              <p className="text-sm text-muted-foreground">Pas encore défini votre humeur du jour ?</p>
+              <p className="text-sm text-muted-foreground">Pas encore défini votre Envie du jour ?</p>
               <Button size="sm" onClick={() => navigate("/mood")} className="gradient-tropical text-primary-foreground">
-                Définir mon mood
+                Définir mon envie
               </Button>
             </motion.div>
           )}

@@ -157,7 +157,7 @@ export default function ActivitiesPage() {
           </Button>
         ) : (
           <Button variant="outline" size="sm" onClick={() => navigate("/mood")}>
-            Définir mon mood
+            Définir mon envie
           </Button>
         )}
       </motion.div>
