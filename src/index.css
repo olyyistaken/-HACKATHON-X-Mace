@@ -1,0 +1,126 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=DM+Sans:wght@300;400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    /* Tropical eco-resort palette */
+    --background: 40 33% 97%;
+    --foreground: 160 30% 12%;
+
+    --card: 40 30% 95%;
+    --card-foreground: 160 30% 12%;
+
+    --popover: 40 33% 97%;
+    --popover-foreground: 160 30% 12%;
+
+    /* Deep jungle green */
+    --primary: 160 45% 28%;
+    --primary-foreground: 40 33% 97%;
+
+    /* Warm sand */
+    --secondary: 35 40% 88%;
+    --secondary-foreground: 160 30% 12%;
+
+    --muted: 35 25% 91%;
+    --muted-foreground: 160 15% 45%;
+
+    /* Ocean blue accent */
+    --accent: 195 65% 48%;
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 0 72% 51%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 35 25% 85%;
+    --input: 35 25% 85%;
+    --ring: 160 45% 28%;
+
+    --radius: 0.75rem;
+
+    /* Custom tokens */
+    --coral: 16 80% 62%;
+    --coral-foreground: 0 0% 100%;
+    --sunset: 28 90% 55%;
+    --sunset-foreground: 0 0% 100%;
+    --lagoon: 185 55% 42%;
+    --lagoon-foreground: 0 0% 100%;
+    --palm: 140 40% 38%;
+    --palm-foreground: 0 0% 100%;
+    --sand-light: 42 45% 93%;
+    --volcanic: 220 15% 25%;
+    --volcanic-foreground: 40 33% 97%;
+
+    --gradient-tropical: linear-gradient(135deg, hsl(160 45% 28%), hsl(185 55% 42%));
+    --gradient-sunset: linear-gradient(135deg, hsl(28 90% 55%), hsl(16 80% 62%));
+    --gradient-ocean: linear-gradient(135deg, hsl(195 65% 48%), hsl(185 55% 42%));
+    --gradient-earth: linear-gradient(135deg, hsl(35 40% 88%), hsl(42 45% 93%));
+
+    --shadow-soft: 0 4px 20px -4px hsl(160 30% 12% / 0.08);
+    --shadow-elevated: 0 8px 30px -8px hsl(160 30% 12% / 0.12);
+    --shadow-glow-primary: 0 4px 20px -4px hsl(160 45% 28% / 0.3);
+    --shadow-glow-accent: 0 4px 20px -4px hsl(195 65% 48% / 0.3);
+
+    --sidebar-background: 160 30% 12%;
+    --sidebar-foreground: 40 33% 97%;
+    --sidebar-primary: 160 45% 28%;
+    --sidebar-primary-foreground: 40 33% 97%;
+    --sidebar-accent: 160 25% 18%;
+    --sidebar-accent-foreground: 40 33% 97%;
+    --sidebar-border: 160 20% 20%;
+    --sidebar-ring: 195 65% 48%;
+
+    --font-display: 'Playfair Display', serif;
+    --font-body: 'DM Sans', sans-serif;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+    font-family: var(--font-body);
+  }
+
+  h1, h2, h3, h4 {
+    font-family: var(--font-display);
+  }
+}
+
+@layer utilities {
+  .gradient-tropical {
+    background: var(--gradient-tropical);
+  }
+  .gradient-sunset {
+    background: var(--gradient-sunset);
+  }
+  .gradient-ocean {
+    background: var(--gradient-ocean);
+  }
+  .gradient-earth {
+    background: var(--gradient-earth);
+  }
+  .shadow-soft {
+    box-shadow: var(--shadow-soft);
+  }
+  .shadow-elevated {
+    box-shadow: var(--shadow-elevated);
+  }
+  .shadow-glow-primary {
+    box-shadow: var(--shadow-glow-primary);
+  }
+  .shadow-glow-accent {
+    box-shadow: var(--shadow-glow-accent);
+  }
+  .text-gradient-tropical {
+    background: var(--gradient-tropical);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+}
